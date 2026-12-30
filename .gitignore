@@ -1,0 +1,10 @@
+build/
+*.o
+*.out
+*.exe
+venv/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.vscode/
